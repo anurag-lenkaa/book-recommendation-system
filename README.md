@@ -102,8 +102,8 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 ## 🧑‍💻 Author
 
 **Anurag Lenka**  
-- [GitHub](https://github.com/anuraglenka)  
-- [LinkedIn](https://linkedin.com/in/anuraglenka)  
+- [GitHub](https://github.com/anuraglenkaa)  
+- [LinkedIn](www.linkedin.com/in/kshama-anurag-lenka-36a945255)  
 - Email: anuraglen333@gmail.com
 
 ---
